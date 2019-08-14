@@ -1,1 +1,0 @@
-ARVA Gazebo ROS plugins
