@@ -142,13 +142,8 @@ following command to spawn the transmitter with id := 1.
 
          $ roslaunch arva_sim spawn_arva_id1.launch
 
-
-
-
-
-
-
-        $ rosrun arva_sim simple_vel_ctrl.py
-
+You can start the searching program using the arva_search.py script implemented in the _arva_sim_ package:
+         
+         $ rosrun arva_sim arva_search.py
 
 
