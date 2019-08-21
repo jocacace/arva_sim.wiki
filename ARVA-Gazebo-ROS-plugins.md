@@ -115,6 +115,11 @@ package. Before to continue, you must install such dependencies:
         $ sudo install_geographiclib_datasets.sh
         $ sudo apt-get install ros-$ROS_DISTRO-hector-*
 
+Select the correct branch for \verb|sitl_gazebo| package:
+
+          $ cd ~/catkin_ws/src/Firmware/Tools/sitl_gazebo
+          $ git checkout master
+
 Finally, you are ready to compile the PX4 software stack:
 
         $ cd ~/catkin_ws/src/Firmware
