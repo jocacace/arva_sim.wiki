@@ -1,4 +1,9 @@
-The _arva_sim_ package implements a transmitter and a receiver plugin. In this wiki page is described how to install and launch a first test of the implemented plugins. 
+The _arva_sim_ package implements a transmitter and a receiver plugin. In this wiki page is described how to install and launch a first test of the implemented plugins. Follow this step-by-step tutorial to:
+
+* Install and configure a new ROS system (based on ROS kinetic and Melodic versions)
+* Download and compile the _arva_sim_ package
+* Test this package using Gazebo simulator
+* Implement a simulation test case in which as simulated Unmanned Aerial Vehicle is equipped with an ARVA transmitter employed in a Rescue mission on an alpine scenario
 
 ### Installation instructions
 The _arva_sim_ package is compatible both with ROS _kinetci kame_ and _melodic_ distributions. In our context, the main difference in these distributions are related to the ROS Gazebo version. In particular, the default version of Gazebo ROS installed are Gazebo 7 and 9, respectively. In order to use _arva_sim_ package with ROS kinetic Kame and Gazebo 8, you should the following branch: [Gazebo7](https://github.com/jocacace/arva_sim/tree/gazebo7-devel), while use the following branch [Gazebo9](https://github.com/jocacace/arva_sim/tree/gazebo9-devel) if you ROS system is based on Gazebo 9 instead.
